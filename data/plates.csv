@@ -1,0 +1,401 @@
+district,plate
+Borken,BOR
+Coesfeld,COE
+Dithmarschen,HEI
+Düren,DN
+Ennepe-Ruhr-Kreis,EN
+Euskirchen,EU
+Gütersloh,GT
+Heinsberg,HS
+Herford,HF
+Herzogtum Lauenburg,RZ
+Hochsauerlandkreis,HSK
+Höxter,HX
+Kleve,KLE
+Lippe,LIP
+Mettmann,ME
+Minden-Lübbecke,MI
+Märkischer Kreis,MK
+Nordfriesland,NF
+Oberbergischer Kreis,GM
+Olpe,OE
+Ostholstein,OH
+Paderborn,PB
+Pinneberg,PI
+Plön,PLÖ
+Recklinghausen,RE
+Rendsburg-Eckernförde,RD
+Rhein-Erft-Kreis,BM
+Rhein-Kreis Neuss,NE
+Rhein-Sieg-Kreis,SU
+Rheinisch-Bergischer Kreis,GL
+Schleswig-Flensburg,SL
+Segeberg,SE
+Siegen-Wittgenstein,SI
+Soest,SO
+Steinburg,IZ
+Steinfurt,ST
+Stormarn,OD
+Städteregion Aachen,AC
+Unna,UN
+Viersen,VIE
+Warendorf,WAF
+Wesel,WES
+Amberg,AM
+Ansbach (city),AN
+Aschaffenburg (city),AB
+Augsburg (city),A
+Bamberg (city),BA
+Bayreuth (city),BT
+Berlin,B
+Bielefeld,BI
+Bochum,BO
+Bonn,BN
+Bottrop,BOT
+Brandenburg an der Havel,BRB
+Braunschweig,BS
+Bremen,HB
+Bremerhaven,HB
+Chemnitz,C
+Coburg (city),CO
+Cottbus,CB
+Darmstadt,DA
+Delmenhorst,DEL
+Dessau-Roßlau,DE
+Dortmund,DO
+Dresden,DD
+Duisburg,DU
+Düsseldorf,D
+Emden,EMD
+Erfurt,EF
+Erlangen,ER
+Essen,E
+Flensburg,FL
+Frankenthal (Pfalz),FT
+Frankfurt (Oder),FF
+Frankfurt am Main,F
+Fürth (city),FÜ
+Gelsenkirchen,GE
+Gera,G
+Hagen,HA
+Halle (Saale),HAL
+Hamburg,HH
+Hamm,HAM
+Herne,HER
+Hof (city),HO
+Ingolstadt,IN
+Jena,J
+Kaiserslautern (city),KL
+Kassel (city),KS
+Kaufbeuren,KF
+Kempten (Allgäu),KE
+Kiel,KI
+Koblenz,KO
+Krefeld,KR
+Köln,K
+Landau in der Pfalz,LD
+Landshut (city),LA
+Leipzig (city),L
+Leverkusen,LEV
+Ludwigshafen am Rhein,LU
+Lübeck,HL
+Magdeburg,MD
+Mainz,MZ
+Memmingen,MM
+Mönchengladbach,MG
+Mülheim an der Ruhr,MH
+München (city),M
+Münster,MS
+Neumünster,NMS
+Neustadt an der Weinstraße,NW
+Nürnberg,N
+Oberhausen,OB
+Offenbach am Main,OF
+Oldenburg (Oldb),OL
+Osnabrück (city),OS
+Passau (city),PA
+Pirmasens,PS
+Potsdam,P
+Regensburg (city),R
+Remscheid,RS
+Rosenheim (city),RO
+Rostock (city),HRO
+Salzgitter,SZ
+Schwabach,SC
+Schweinfurt (city),SW
+Schwerin,SN
+Solingen,SG
+Speyer,SP
+Straubing,SR
+Suhl,SHL
+Trier,TR
+Weiden i.d. OPf.,WEN
+Weimar,WE
+Wiesbaden,WI
+Wilhelmshaven,WHV
+Wolfsburg,WOB
+Worms,WO
+Wuppertal,W
+Würzburg (city),WÜ
+Zweibrücken,ZW
+Ahrweiler,AW
+Aichach-Friedberg,AIC
+Alb-Donau-Kreis,UL
+Altenburger Land,ABG
+Altenkirchen (Westerwald),AK
+Altmarkkreis Salzwedel,SAW
+Altötting,AÖ
+Alzey-Worms,AZ
+Amberg-Sulzbach,AS
+Ammerland,WST
+Anhalt-Bitterfeld,ABI
+Ansbach (district),AN
+Aschaffenburg (district),AB
+Augsburg (district),A
+Aurich,AUR
+Bad Dürkheim,DÜW
+Bad Kissingen,KG
+Bad Kreuznach,KH
+Bad Tölz-Wolfratshausen,TÖL
+Bamberg (district),BA
+Barnim,BAR
+Bautzen,BZ
+Bayreuth (district),BT
+Berchtesgadener Land,BGL
+Bergstraße,HP
+Bernkastel-Wittlich,WIL
+Biberach,BC
+Birkenfeld,BIR
+Bodenseekreis,FN
+Breisgau-Hochschwarzwald,FR
+Burgenlandkreis,BLK
+Böblingen,BB
+Börde,BK
+Calw,CW
+Celle,CE
+Cham,CHA
+Cloppenburg,CLP
+Coburg (district),CO
+Cochem-Zell,COC
+Cuxhaven,CUX
+Dachau,DAH
+Dahme-Spreewald,LDS
+Darmstadt-Dieburg,DA
+Deggendorf,DEG
+Diepholz,DH
+Dillingen a.d. Donau,DLG
+Dingolfing-Landau,DGF
+Donau-Ries,DON
+Donnersbergkreis,KIB
+Ebersberg,EBE
+Eichsfeld,EIC
+Eichstätt,EI
+Eifelkreis Bitburg-Prüm,BIT
+Elbe-Elster,EE
+Emmendingen,EM
+Emsland,EL
+Enzkreis,PF
+Erding,ED
+Erlangen-Höchstadt,ERH
+Erzgebirgskreis,ERZ
+Esslingen,ES
+Forchheim,FO
+Freising,FS
+Freudenstadt,FDS
+Freyung-Grafenau,FRG
+Friesland,FRI
+Fulda,FD
+Fürstenfeldbruck,FFB
+Fürth (district),FÜ
+Garmisch-Partenkirchen,GAP
+Germersheim,GER
+Gießen,GI
+Gifhorn,GF
+Goslar,GS
+Gotha,GTH
+Grafschaft Bentheim,NOH
+Greiz,GRZ
+Groß-Gerau,GG
+Göppingen,GP
+Görlitz,GR
+Göttingen,GÖ
+Günzburg,GZ
+Hameln-Pyrmont,HM
+Harburg,WL
+Harz,HZ
+Havelland,HVL
+Haßberge,HAS
+Heidekreis,HK
+Heidenheim,HDH
+Heilbronn (district),HN
+Helmstedt,HE
+Hersfeld-Rotenburg,HEF
+Hildburghausen,HBN
+Hildesheim,HI
+Hochtaunuskreis,HG
+Hof (district),HO
+Hohenlohekreis,KÜN
+Holzminden,HOL
+Ilm-Kreis,IK
+Jerichower Land,JL
+Kaiserslautern (district),KL
+Karlsruhe (district),KA
+Kassel (district),KS
+Kelheim,KEH
+Kitzingen,KT
+Konstanz,KN
+Kronach,KC
+Kulmbach,KU
+Kusel,KUS
+Kyffhäuserkreis,KYF
+Lahn-Dill-Kreis,LDK
+Landsberg am Lech,LL
+Landshut (district),LA
+Leer,LER
+Leipzig (district),L
+Lichtenfels,LIF
+Limburg-Weilburg,LM
+Lindau (Bodensee),LI
+Ludwigsburg,LB
+Ludwigslust-Parchim,LUP
+Lörrach,LÖ
+Lüchow-Dannenberg,DAN
+Lüneburg,LG
+Main-Kinzig-Kreis,MKK
+Main-Spessart,MSP
+Main-Tauber-Kreis,TBB
+Main-Taunus-Kreis,MTK
+Mainz-Bingen,MZ
+Mansfeld-Südharz,MSH
+Marburg-Biedenkopf,MR
+Mayen-Koblenz,MYK
+Mecklenburgische Seenplatte,MSE
+Meißen,MEI
+Merzig-Wadern,MZG
+Miesbach,MB
+Miltenberg,MIL
+Mittelsachsen,FG
+Märkisch-Oderland,MOL
+Mühldorf a. Inn,MÜ
+München (district),M
+Neckar-Odenwald-Kreis,MOS
+Neu-Ulm,NU
+Neuburg-Schrobenhausen,ND
+Neumarkt i.d. OPf.,NM
+Neunkirchen,NK
+Neustadt a.d. Aisch-Bad Windsheim,NEA
+Neustadt a.d. Waldnaab,NEW
+Neuwied,NR
+Nienburg (Weser),NI
+Nordhausen,NDH
+Nordsachsen,TDO
+Nordwestmecklenburg,NWM
+Northeim,NOM
+Nürnberger Land,LAU
+Oberallgäu,OA
+Oberhavel,OHV
+Oberspreewald-Lausitz,OSL
+Odenwaldkreis,ERB
+Oder-Spree,LOS
+Offenbach,OF
+Oldenburg,OL
+Ortenaukreis,OG
+Osnabrück (district),OS
+Ostalbkreis,AA
+Ostallgäu,OAL
+Osterholz,OHZ
+Ostprignitz-Ruppin,OPR
+Passau (district),PA
+Peine,PE
+Pfaffenhofen a.d. Ilm,PAF
+Potsdam-Mittelmark,PM
+Prignitz,PR
+Rastatt,RA
+Ravensburg,RV
+Regen,REG
+Regensburg (district),R
+Region Hannover,H
+Regionalverband Saarbrücken,SB
+Rems-Murr-Kreis,WN
+Reutlingen,RT
+Rhein-Hunsrück-Kreis,SIM
+Rhein-Lahn-Kreis,EMS
+Rhein-Neckar-Kreis,HD
+Rhein-Pfalz-Kreis,RP
+Rheingau-Taunus-Kreis,RÜD
+Rhön-Grabfeld,NES
+Rosenheim (district),RO
+Rostock (district),LRO
+Rotenburg (Wümme),ROW
+Roth,RH
+Rottal-Inn,PAN
+Rottweil,RW
+Saale-Holzland-Kreis,SHK
+Saale-Orla-Kreis,SOK
+Saalekreis,SK
+Saalfeld-Rudolstadt,SLF
+Saarlouis,SLS
+Saarpfalz-Kreis,HOM
+Salzlandkreis,SLK
+Schaumburg,SHG
+Schmalkalden-Meiningen,SM
+Schwalm-Eder-Kreis,HR
+Schwandorf,SAD
+Schwarzwald-Baar-Kreis,VS
+Schweinfurt (district),SW
+Schwäbisch Hall,SHA
+Sigmaringen,SIG
+Sonneberg,SON
+Spree-Neiße,SPN
+St. Wendel,WND
+Stade,STD
+Starnberg,STA
+Stendal,SDL
+Straubing-Bogen,SR
+Sächsische Schweiz-Osterzgebirge,PIR
+Sömmerda,SÖM
+Südliche Weinstraße,SÜW
+Südwestpfalz,PS
+Teltow-Fläming,TF
+Tirschenreuth,TIR
+Traunstein,TS
+Trier-Saarburg,TR
+Tuttlingen,TUT
+Tübingen,TÜ
+Uckermark,UM
+Uelzen,UE
+Unstrut-Hainich-Kreis,UH
+Unterallgäu,MN
+Vechta,VEC
+Verden,VER
+Vogelsbergkreis,VB
+Vogtlandkreis,V
+Vorpommern-Greifswald,VG
+Vorpommern-Rügen,VR
+Vulkaneifel,DAU
+Waldeck-Frankenberg,KB
+Waldshut,WT
+Wartburgkreis,WAK
+Weilheim-Schongau,WM
+Weimarer Land,AP
+Weißenburg-Gunzenhausen,WUG
+Werra-Meißner-Kreis,ESW
+Wesermarsch,BRA
+Westerwaldkreis,WW
+Wetteraukreis,FB
+Wittenberg,WB
+Wittmund,WTM
+Wolfenbüttel,WF
+Wunsiedel i. Fichtelgebirge,WUN
+Würzburg (district),WÜ
+Zollernalbkreis,BL
+Zwickau,Z
+Baden-Baden,BAD
+Freiburg im Breisgau,FR
+Heidelberg,HD
+Heilbronn (city),HN
+Karlsruhe (city),KA
+Mannheim,MA
+Pforzheim,PF
+Stuttgart,S
+Ulm,UL

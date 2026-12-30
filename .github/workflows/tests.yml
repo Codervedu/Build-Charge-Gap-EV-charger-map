@@ -1,0 +1,29 @@
+name: tests
+on: [push, pull_request]
+jobs:
+  python:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: pip install -r requirements.txt -r requirements-test.txt
+      - run: python -m pytest -q
+      - run: python -m gap.plan --chargers 10000 --fairness 0.5
+      - run: python -m gap.evaluate && python -m gap.export
+      - run: git diff --exit-code
+  web:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: web
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci
+      - run: npm run build
+      - run: npm test
+      - run: git diff --exit-code ../docs/app.js

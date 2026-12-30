@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Charge Gap: where should Germany put its next EV chargers?</title>
+<meta name="description" content="A map of public EV chargers in all 400 German districts, and a planner that decides where the next ones go. Change the priority and see the answer change.">
+<link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <p class="sign" aria-hidden="true"><i>D</i><b>CHARGE</b><em></em><b>GAP</b></p>
+  <h1>Where should Germany put its next EV chargers?</h1>
+  <p id="intro"></p>
+</header>
+
+<main>
+<section class="planner" aria-label="Planner">
+  <form id="controls">
+    <label class="slider">New charge points <output id="budget-out"></output>
+      <input type="range" id="budget"></label>
+    <label class="slider">What comes first? <output id="fairness-out"></output>
+      <input type="range" id="fairness" min="0" max="100" step="5" aria-describedby="ends">
+      <span class="ends" id="ends"><span>Worst-off districts</span><span>Most people over the average</span></span></label>
+    <fieldset><legend>Count</legend>
+      <label><input type="radio" name="kind" value="points" checked><span>All charge points</span></label>
+      <label><input type="radio" name="kind" value="fast"><span>Only fast ones, above 22 kW</span></label></fieldset>
+    <fieldset><legend>Compare per</legend>
+      <label><input type="radio" name="per" value="people" checked><span>Resident</span></label>
+      <label><input type="radio" name="per" value="cars"><span>Electric car</span></label></fieldset>
+  </form>
+
+  <div class="result">
+    <p id="story" aria-live="polite"></p>
+    <figure id="tradeoff">
+      <figcaption>Each dot is another priority for the same number of chargers. Pick one to use it.</figcaption>
+      <div id="curve"></div>
+    </figure>
+  </div>
+
+  <figure class="map">
+    <fieldset class="when"><legend class="hide">Show the map</legend>
+      <label><input type="radio" name="when" value="today"><span>Today</span></label>
+      <label><input type="radio" name="when" value="then" checked><span>With the new chargers</span></label></fieldset>
+    <div id="map"></div>
+    <figcaption><ul id="key"></ul></figcaption>
+    <div id="tip" hidden></div>
+  </figure>
+</section>
+
+<section class="car-park" aria-labelledby="park-title">
+  <div class="park-head">
+    <h2 id="park-title"></h2>
+    <label class="find">Find a district <input type="search" id="find" list="names" autocomplete="off"><datalist id="names"></datalist></label>
+  </div>
+  <p id="found" role="status"></p>
+  <ol id="bays"></ol>
+  <button type="button" id="more"></button>
+</section>
+
+<section class="replay" aria-labelledby="replay-title">
+  <h2 id="replay-title">What if the past year had been planned like this?</h2>
+  <div id="replay"></div>
+</section>
+
+<section class="notes" aria-labelledby="notes-title">
+  <h2 id="notes-title">What to know before you use it</h2>
+  <div>
+  <p><strong>The average is a yardstick, not a need.</strong> Nobody knows how many chargers a district needs. The planner compares each
+  district with today’s German average. A place where most people charge at home can do well below it.</p>
+  <p><strong>Residents are a rough stand-in for demand.</strong> Traffic, tourists, motorways and private chargers are missing. Electric cars are only
+  published for 38 larger regions, and are shared out here by residents. The choice
+  matters: 68 of the 75 districts in the five eastern states are below the average per resident, but only 12 per electric car.</p>
+  <p><strong>Borders are not walls.</strong> People also charge in the next district, and inside a district one town can have everything.</p>
+  <p><strong>The register is not complete.</strong> It lists chargers whose operators have finished the paperwork, so the newest ones are missing.</p>
+  <p><a href="https://github.com/Codervedu/Build-Charge-Gap-EV-charger-map">Code, method and tests</a></p>
+  <p class="credit">Chargers: Bundesnetzagentur, Ladesäulenregister, 8 December 2026, added up by district. Residents and electric cars: Eurostat, 2025.
+  District borders: © EuroGeographics for the administrative boundaries, via Eurostat Nuts2json.</p>
+  </div>
+</section>
+</main>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

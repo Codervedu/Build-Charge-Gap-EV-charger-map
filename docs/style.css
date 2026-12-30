@@ -1,0 +1,98 @@
+@font-face { font-family: Barlow; font-weight: 400; src: url(fonts/barlow-semi-condensed-latin-400-normal.woff2) format("woff2"); }
+@font-face { font-family: Barlow; font-weight: 600; src: url(fonts/barlow-semi-condensed-latin-600-normal.woff2) format("woff2"); }
+:root {
+  --ground: #cdd3d4; --panel: #e6eaea; --asphalt: #59636a; --paint: #fff; --ink: #14191c; --soft: #465056;
+  --blue: #0b3d91; --line: #9aa5a9;
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--ground); color: var(--ink); font: 400 1.125rem/1.5 Barlow, sans-serif; }
+header, main > section { max-width: 76rem; margin-inline: auto; padding-inline: clamp(1rem, 3vw, 2rem); }
+header { padding-block: 2rem 1.5rem; }
+h1, h2 { font-weight: 600; line-height: 1.15; text-wrap: balance; margin: 0; }
+h1 { font-size: clamp(1.75rem, 4vw, 2.75rem); margin-top: 1.25rem; }
+h2 { font-size: 1.625rem; }
+p { margin: 0; }
+#intro { max-width: 66ch; margin-top: .6rem; }
+a { color: var(--blue); }
+:focus-visible { outline: 3px solid var(--blue); outline-offset: 2px; }
+.hide { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+
+/* Number plates: blue band with the country letter, black letters, round seal */
+.sign, .plate { display: inline-flex; align-items: stretch; background: #fff; border: .07em solid var(--ink); border-radius: .16em;
+  font-weight: 600; line-height: 1; overflow: hidden; white-space: nowrap; }
+.sign { font-size: clamp(2.5rem, 9vw, 5.5rem); }
+.sign i, .plate i { background: var(--blue); color: #fff; font-style: normal; font-size: .36em; padding: 0 .38em .3em; display: flex; align-items: end; }
+.sign b, .plate b { font-weight: 600; padding: .1em .16em .14em; letter-spacing: .02em; }
+.sign em, .plate em { align-self: center; width: .3em; height: .3em; border-radius: 50%; background: #c3cacd; border: .04em solid #7d888d; flex: none; }
+
+.planner { display: grid; grid-template-columns: minmax(20rem, 27rem) 1fr; grid-template-rows: auto 1fr; gap: 1.25rem 2.5rem; align-items: start; }
+#controls { display: grid; gap: 1.1rem; background: var(--panel); padding: 1.25rem; border-radius: .5rem; }
+.slider { display: grid; grid-template-columns: 1fr auto; font-weight: 600; }
+.slider input { grid-column: 1 / -1; width: 100%; margin: .5rem 0 0; accent-color: var(--blue); height: 1.5rem; }
+.ends { grid-column: 1 / -1; display: flex; justify-content: space-between; gap: 1rem; font-weight: 400; font-size: 1rem; color: var(--soft); }
+.ends span:last-child { text-align: right; }
+fieldset { border: 0; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: .4rem; }
+legend { font-weight: 600; padding: 0; margin-bottom: .35rem; }
+fieldset label { position: relative; }
+fieldset input { position: absolute; opacity: 0; inset: 0; width: 100%; height: 100%; margin: 0; cursor: pointer; }
+fieldset span { display: block; padding: .3rem .75rem; border: 1px solid #78858a; border-radius: .25rem; background: #fff; }
+fieldset input:checked + span { background: var(--blue); border-color: var(--blue); color: #fff; }
+fieldset input:focus-visible + span { outline: 3px solid var(--blue); outline-offset: 2px; }
+
+.result { grid-column: 1; }
+#story { font-size: 1.25rem; line-height: 1.4; }
+figure { margin: 0; }
+#tradeoff { margin-top: 1.25rem; }
+#tradeoff figcaption { font-size: 1rem; color: var(--soft); max-width: 48ch; }
+#curve svg { display: block; width: 100%; height: auto; overflow: visible; }
+#curve text { font: 400 14px Barlow, sans-serif; fill: var(--soft); }
+#curve .now { font-weight: 600; fill: var(--ink); }
+#curve circle.dot { fill: var(--asphalt); cursor: pointer; }
+#curve circle.on { fill: var(--blue); stroke: var(--ground); stroke-width: 2; }
+#curve circle.hit { fill: transparent; cursor: pointer; }
+
+.map { grid-column: 2; grid-row: 1 / 3; position: relative; display: grid; grid-template-columns: 1fr; justify-items: center; }
+.when { justify-self: start; }
+#map { width: 100%; }
+#map svg { display: block; width: 100%; max-height: 54rem; margin-inline: auto; }
+#map path { stroke: var(--ground); stroke-width: 1; vector-effect: non-scaling-stroke; }
+#map path.picked { stroke: var(--ink); stroke-width: 2.5; }
+#key { list-style: none; display: flex; flex-wrap: wrap; justify-content: center; gap: .25rem 1.1rem; margin: .5rem 0 0; padding: 0; font-size: 1rem; }
+#key i { display: inline-block; width: 1.1rem; height: 1.1rem; border-radius: .15rem; margin-right: .4rem; vertical-align: -.18rem; }
+#tip { position: absolute; pointer-events: none; background: #fff; border: 1px solid var(--ink); border-radius: .25rem; padding: .5rem .7rem; font-size: 1rem; line-height: 1.35; width: max-content; max-width: 16rem; z-index: 2; }
+#tip strong { display: block; font-weight: 600; }
+
+/* The car park: one painted bay per district that gets chargers */
+.car-park { margin-top: 3rem !important; max-width: none !important; background: var(--asphalt); color: #fff; padding-block: 2.25rem 2.5rem;
+  padding-inline: max(clamp(1rem, 3vw, 2rem), calc((100vw - 72rem) / 2)) !important; }
+.park-head { display: flex; flex-wrap: wrap; gap: .75rem 2rem; justify-content: space-between; align-items: end; }
+.park-head h2 { max-width: 34ch; }
+.find input { font: inherit; padding: .3rem .6rem; border: 1px solid #fff; border-radius: .25rem; width: 14rem; max-width: 100%; color: var(--ink); background: #fff; }
+#found { min-height: 1.5em; margin-top: .75rem; }
+#bays { list-style: none; margin: .75rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(11.5rem, 1fr)); row-gap: 1.75rem; }
+#bays li { border-left: 4px solid var(--paint); border-right: 4px solid var(--paint); margin-right: -4px; padding: .9rem .6rem .8rem; text-align: center; min-width: 0; }
+.plate { font-size: 1.85rem; color: var(--ink); }
+#bays strong { display: block; font-weight: 600; margin-top: .55rem; line-height: 1.25; overflow-wrap: anywhere; }
+#bays small { display: block; font-size: 1rem; line-height: 1.35; margin-top: .15rem; }
+button { font: inherit; font-weight: 600; margin-top: 1.75rem; padding: .45rem 1rem; background: #fff; color: var(--ink); border: 0; border-radius: .25rem; cursor: pointer; }
+.car-park :focus-visible { outline-color: #fff; }
+
+.replay, .notes { padding-block: 2.75rem 0; }
+#replay { margin-top: .75rem; display: grid; grid-template-columns: minmax(0, 32rem) 1fr; gap: 1.5rem 3rem; align-items: center; }
+#replay p + p { margin-top: .75rem; }
+.bars { display: grid; gap: .9rem; margin: 0; }
+.bars dt { font-weight: 600; }
+.bars dd { margin: .2rem 0 0; background: #b3bcbf; border-radius: .25rem; height: 1.75rem; }
+.bars dd i { display: block; height: 100%; background: var(--blue); border-radius: .25rem; }
+.notes { display: grid; grid-template-columns: 18rem minmax(0, 68ch); gap: 1rem 3rem; padding-bottom: 3.5rem; }
+.notes p + p { margin-top: .75rem; }
+.notes strong { font-weight: 600; }
+.credit { font-size: 1rem; color: var(--soft); }
+
+@media (max-width: 60rem) {
+  .planner { grid-template-columns: minmax(0, 1fr); }
+  .map { grid-column: 1; grid-row: auto; }
+  #replay, .notes { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 30rem) { #bays { grid-template-columns: 1fr 1fr; } .plate { font-size: 1.5rem; } }

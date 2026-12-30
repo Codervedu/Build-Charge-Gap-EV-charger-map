@@ -1,0 +1,177 @@
+{
+ "points": {
+  "total": 216460,
+  "line": 2.59,
+  "budget": 10000,
+  "districts_below": 246,
+  "people_below": 52108568,
+  "needed_for_everyone": 30176,
+  "lowest_rate": 0.87,
+  "compare": {
+   "as in the past year": {
+    "people_lifted": 4516405,
+    "districts_lifted": 23,
+    "people_below": 47592163,
+    "lowest_rate": 0.88,
+    "districts_served": 400
+   },
+   "by residents": {
+    "people_lifted": 4740244,
+    "districts_lifted": 22,
+    "people_below": 47368324,
+    "lowest_rate": 0.98,
+    "districts_served": 400
+   },
+   "most people over the line": {
+    "people_lifted": 30536059,
+    "districts_lifted": 122,
+    "people_below": 21572509,
+    "lowest_rate": 0.87,
+    "districts_served": 122
+   },
+   "half and half": {
+    "people_lifted": 20459538,
+    "districts_lifted": 80,
+    "people_below": 31649030,
+    "lowest_rate": 1.87,
+    "districts_served": 179
+   },
+   "worst-off first": {
+    "people_lifted": 0,
+    "districts_lifted": 0,
+    "people_below": 52108568,
+    "lowest_rate": 2.1,
+    "districts_served": 146
+   }
+  },
+  "replay": {
+   "opened": 29254,
+   "line": 2.24,
+   "people_below_at_start": 52296220,
+   "needed_for_everyone": 27153,
+   "went_to_districts_already_over": 13559,
+   "real": {
+    "people_lifted": 15126777,
+    "districts_lifted": 74,
+    "people_below": 37169443,
+    "lowest_rate": 0.87,
+    "districts_served": 400
+   },
+   "planned": {
+    "people_lifted": 52296220,
+    "districts_lifted": 248,
+    "people_below": 0,
+    "lowest_rate": 2.28,
+    "districts_served": 250
+   },
+   "chargers_for_the_same_effect": 2550
+  },
+  "fragile": {
+   "most people over the line": {
+    "districts": 122,
+    "also_per_electric_car": 66
+   },
+   "worst-off first": {
+    "districts": 146,
+    "also_per_electric_car": 95
+   },
+   "below in the east": {
+    "districts": 75,
+    "per_resident": 68,
+    "per_electric_car": 12
+   },
+   "below the line": {
+    "districts": 246,
+    "also_with_neighbours": 198
+   }
+  }
+ },
+ "fast": {
+  "total": 57703,
+  "line": 0.69,
+  "budget": 3000,
+  "districts_below": 193,
+  "people_below": 49019356,
+  "needed_for_everyone": 9067,
+  "lowest_rate": 0.14,
+  "compare": {
+   "as in the past year": {
+    "people_lifted": 4086566,
+    "districts_lifted": 19,
+    "people_below": 44932790,
+    "lowest_rate": 0.14,
+    "districts_served": 385
+   },
+   "by residents": {
+    "people_lifted": 4954272,
+    "districts_lifted": 21,
+    "people_below": 44065084,
+    "lowest_rate": 0.17,
+    "districts_served": 400
+   },
+   "most people over the line": {
+    "people_lifted": 28864437,
+    "districts_lifted": 124,
+    "people_below": 20154919,
+    "lowest_rate": 0.14,
+    "districts_served": 124
+   },
+   "half and half": {
+    "people_lifted": 19992012,
+    "districts_lifted": 89,
+    "people_below": 29027344,
+    "lowest_rate": 0.46,
+    "districts_served": 145
+   },
+   "worst-off first": {
+    "people_lifted": 0,
+    "districts_lifted": 0,
+    "people_below": 49019356,
+    "lowest_rate": 0.53,
+    "districts_served": 91
+   }
+  },
+  "replay": {
+   "opened": 10967,
+   "line": 0.56,
+   "people_below_at_start": 49148038,
+   "needed_for_everyone": 7666,
+   "went_to_districts_already_over": 5504,
+   "real": {
+    "people_lifted": 18428335,
+    "districts_lifted": 83,
+    "people_below": 30719703,
+    "lowest_rate": 0.14,
+    "districts_served": 386
+   },
+   "planned": {
+    "people_lifted": 49148038,
+    "districts_lifted": 196,
+    "people_below": 0,
+    "lowest_rate": 0.62,
+    "districts_served": 231
+   },
+   "chargers_for_the_same_effect": 1050
+  },
+  "fragile": {
+   "most people over the line": {
+    "districts": 124,
+    "also_per_electric_car": 69
+   },
+   "worst-off first": {
+    "districts": 91,
+    "also_per_electric_car": 70
+   },
+   "below in the east": {
+    "districts": 75,
+    "per_resident": 35,
+    "per_electric_car": 4
+   },
+   "below the line": {
+    "districts": 193,
+    "also_with_neighbours": 138
+   }
+  }
+ },
+ "total_kw": 9663736
+}
